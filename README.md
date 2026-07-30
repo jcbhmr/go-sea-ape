@@ -30,7 +30,7 @@ Use it like you would a normal Go installation.
    platforms' Go distributions to the destination distribution's `pkg/tool/`
    directory.
 4. Rename all `bin/*` binaries from each of the supported platforms' Go
-   distributions to `bin/#*.$GOOS-$GOARCH` in the destination distribution. Move
+   distributions to `bin/__*.$GOOS-$GOARCH` in the destination distribution. Move
    the `.exe` suffix to the end of name for the Windows binaries.
 5. Compile the wrapper `go` and `gofmt` binaries to `bin/` in the destination
    distribution. These are jumpers that will execute the appropriate
