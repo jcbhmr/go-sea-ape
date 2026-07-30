@@ -1,0 +1,16 @@
+{
+  "tasks": {
+    "dev": "deno --watch --reload main.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "@std/fs": "jsr:@std/fs@^1.0.24",
+    "@std/http": "jsr:@std/http@1",
+    "@std/media-types": "jsr:@std/media-types@^1.1.0",
+    "@std/path": "jsr:@std/path@^1.1.6",
+    "@std/tar": "jsr:@std/tar@^0.1.10",
+    "@zip.js/zip.js": "npm:@zip.js/zip.js@^2.8.34",
+    "execa": "npm:execa@^10.0.0",
+    "tempy": "npm:tempy@^3.2.0"
+  }
+}
